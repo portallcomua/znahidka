@@ -1,6 +1,7 @@
 <?php
 /**
  * Plugin Name: Znahidka.org - Lost & Found
+ * Update URI: https://github.com/portallcomua/znahidka
  * Description: Система для загублених речей з унікальними кодами наліпок
  * Version: 1.0
  * Author: Znahidka.org
@@ -407,3 +408,5 @@ function znahidka_template_include( $template ) {
     }
     return $template;
 }
+require_once __DIR__ . '/ua-repo-updater.php';
+new UA_Repo_Updater( __FILE__, 'portallcomua/znahidka', 'znahidka', '1.0', 'znahidka.zip', 'Znahidka.org - Lost & Found' );
